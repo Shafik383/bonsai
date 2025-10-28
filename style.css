@@ -1,0 +1,270 @@
+/* General Styles */
+:root {
+    --main-color: #3fd87f;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+}
+
+h2,
+h3 {
+    color: #333;
+}
+
+.section-title {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.button {
+    background: var(--main-color);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #27ae60;
+}
+
+/* Pricing Section */
+.plans {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.plan-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    position: relative;
+    font-family: Arial,sans-serif;
+    overflow: hidden;
+}
+
+.plan-header {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.plan-title {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+.price {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #2ecc71;
+    margin: 5px 0;
+}
+
+.per-month {
+    font-size: 0.9em;
+    color: #666;
+    font-weight: normal;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.features-list li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.features-list li:before {
+    content: "✓";
+    color: #2ecc71;
+    margin-right: 10px;
+}
+
+
+
+
+
+
+.add-ons {
+    width: 100%;
+    max-width: 600px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.add-on-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.add-on-item:last-child {
+    border-bottom: none;
+}
+
+.add-on-title {
+    font-weight: bold;
+}
+
+.add-on-price {
+    font-weight: bold;
+    color: #555;
+}
+
+.plan-card:first-child {
+    background: linear-gradient(rgb(255, 0, 170), rgb(225, 0, 255));
+}
+
+.plan-card:last-child {
+    background: linear-gradient(rgb(255, 123, 0), rgb(255, 208, 0));
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+
+}
+
+.nav-first {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 50px;
+}
+
+.nav-sec {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 50px;
+}
+
+.logo {
+    height: 30px;
+}
+
+
+
+
+    
+
+.download-button {
+    border: none;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid white;
+    background-color:rgb(165, 221, 165);
+border-radius: 12px;}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+body {
+    margin: 0px;
+    text-align: center;
+    background: linear-gradient((#E4F3E3), (#5CA9E9));
+}
+
+/* .download-button:hover {
+    background-color: white;
+} */
+
+.plan-card:first-child:hover {
+    margin: 30px;
+}
+
+
+.card:last-child::before{
+    content: "Most popular";
+    position: absolute;
+    top: -100px;
+    right:0;
+background-color:#0ea68a;
+color:#fff;
+padding: 40px;
+border-radius: 6px;
+font-size: 12px;
+display: block;
+transform: rotate(0deg);
+text-align: center;
+transition: all 0.5s;
+
+
+
+}
+/* .most-popular {
+    position: absolute;
+    top: 15px;
+    right: -10px;
+    background: #0ea68a;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    opacity: 0;
+    transform: rotate(0deg) scale(1); */
+/* } */
+
+/* .most-popular:hover {
+    transform: rotate(45deg) scale(1.2) ;
+    opacity: 1; */
+
+/* } */
+.download-button::before{position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    120deg, 
+    rgba(255,255,255,0.0) 0%, 
+    rgba(255,255,255,0.5) 50%, 
+    rgba(255,255,255,0.0) 100%
+  );
+  transform: rotate(25deg) translateX(-100%);
+  transition: transform 0.7s ease;
+}
+.download-button:hover:before{transform: rotate(25deg) translateX(100%);}
